@@ -1,0 +1,42 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.expense-item {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.expense-title {
+  color: #48bb78; /* Matching the green title color */
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+}
+
+.expense-details p {
+  color: #2d3748;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+.expense-details strong {
+  font-weight: 700;
+}
+
+.loading, .no-data {
+  text-align: center;
+  color: #718096;
+  font-size: 1rem;
+  margin-top: 20px;
+}

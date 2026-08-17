@@ -1,0 +1,26 @@
+<div class="container">
+  <h1>Expense List</h1>
+
+  <div *ngIf="isLoading" class="loading">
+    Loading expenses...
+  </div>
+
+  <div *ngIf="!isLoading && expenses.length === 0" class="no-data">
+    No expenses found.
+  </div>
+
+  <div *ngFor="let expense of expenses; let i = index" class="expense-item">
+    <h3 class="expense-title">{{ i + 1 }}. {{ expense.expenseName }}</h3>
+    <div class="expense-details">
+      <p><strong>Amount:</strong> ${{ expense.amount }}</p>
+      <p><strong>Date:</strong> {{ expense.date | date: 'yyyy-MM-dd' }}</p>
+      <p *ngIf="expense.description"><strong>Description:</strong> {{ expense.description }}</p>
+    </div>
+  </div>
+
+    <div class="link-container">
+        <a routerLink="/update-expense" class="update-link">
+        Update Expense
+        </a>
+    </div>
+</div>

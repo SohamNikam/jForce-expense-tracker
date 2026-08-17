@@ -1,0 +1,38 @@
+<div class="container">
+  <h1>Update Expense</h1>
+
+  <div class="id-section">
+    <button type="button" class="prompt-btn" (click)="promptForExpenseId()">
+      {{ expenseId ? 'Change ID (Selected: #' + expenseId + ')' : 'Enter Expense ID Prompt' }}
+    </button>
+  </div>
+
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label>Expense ID to Update:</label>
+      <input  type="number"  [(ngModel)]="expenseId" name="expenseId" class="form-input" placeholder="Enter Expense ID" required />
+    </div>
+
+    <div class="form-group">
+      <label>Expense Name:</label>
+      <input type="text" [(ngModel)]="expenseName" name="expenseName" class="form-input" required />
+    </div>
+
+    <div class="form-group">
+      <label>Amount:</label>
+      <input type="number" [(ngModel)]="amount" name="amount" class="form-input" required />
+    </div>
+
+    <div class="form-group">
+      <label>Date:</label>
+      <input type="date" [(ngModel)]="date" name="date" class="form-input" required />
+    </div>
+
+    <div class="form-group">
+      <label>Description:</label>
+      <textarea [(ngModel)]="description" name="description" class="form-input textarea-input" rows="4"></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">Update Expense</button>
+  </form>
+</div>
